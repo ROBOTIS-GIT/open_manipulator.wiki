@@ -1,0 +1,10 @@
+###### [[Home]]
+###### [[Types|]]
+ - [Chain](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#specification)
+ - [SCARA](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#downloads)
+ - [Link](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#pin-specification)
+ - [Chain](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#specification)
+ - [Planar](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#downloads)
+ - [Delta](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#pin-specification)
+ - [Stewart](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#downloads)
+ - [Linear](https://github.com/ROBOTIS-GIT/OpenCR/wiki/Hardware_Specification#pin-specification)
