@@ -30,6 +30,6 @@
 
 ## Image of OpenManipulator Chain
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.PNG)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.jpg)
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_Capture.jpg)
