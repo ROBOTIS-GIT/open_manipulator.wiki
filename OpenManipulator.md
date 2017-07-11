@@ -7,14 +7,14 @@
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.PNG)
 
-### [[OpenManipulator SCARA]]
+### [[OpenManipulator SCARA]]   (Be released in Summer)
 
-### [[OpenManipulator Link]]
+### [[OpenManipulator Link]]    (Be released in Summer)
 
-### [[OpenManipulator Planar]]
+### [[OpenManipulator Planar]]  (Be released in Autumn)
 
-### [[OpenManipulator Delta]]
+### [[OpenManipulator Delta]]   (Be released in Autumn)
 
-### [[OpenManipulator Stewart]]
+### [[OpenManipulator Stewart]] (Be released in Winter)
 
-### [[OpenManipulator Linear]]
+### [[OpenManipulator Linear]]  (Be released in Winter)
