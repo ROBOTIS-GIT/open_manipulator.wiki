@@ -1,5 +1,7 @@
 # overview
 
+![](https://github.com/ROBOTIS-GIT/ROBOTIS-Documents/blob/master/wiki-images/OpenManipulator/OpenManipulator_Introduction.jpg)
+
 ROS-enabled OpenManipulator is a full open robot platform consisting of **OpenSoftware**​, **OpenHardware** and **OpenCR(Embedded board)​**.
 
 ## OpenSoftware
