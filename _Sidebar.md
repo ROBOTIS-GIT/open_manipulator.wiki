@@ -2,9 +2,9 @@
 ###### [[OpenManipulator]]
 
 ###### [Chain](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain)
- - [Specification](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#Specification)
- - [Hardware Setup](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#Hardware-Setup)
- - [Software Setup](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#Software-Setup)
+ - [Specification](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#specification)
+ - [Hardware Setup](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#hardware_setup)
+ - [Software Setup](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-Chain#software_setup)
 
 ###### [SCARA](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-SCARA)
  - [Specification](https://github.com/ROBOTIS-GIT/open_manipulator/wiki/OpenManipulator-SCARA#Specification)
