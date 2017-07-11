@@ -88,8 +88,6 @@ In order to run Open-Manipulator simulation with MoveIt!, open a new terminal wi
 
 Install dependent packages for the Open-Manipulator.
 
-.. code-block:: bash
-
  $ `cd ~/catkin_ws/src`
  $ `git clone https://github.com/ROBOTIS-GIT/turtlebot3.git`
  $ `cd ~/catkin_ws && catkin_make`
@@ -106,6 +104,6 @@ Below command will load the TurtleBot3 Waffle with Open-Manipulator on Rviz.
 
 ## Image of OpenManipulator Chain
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.PNG)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.jpg)
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_Capture.jpg)
