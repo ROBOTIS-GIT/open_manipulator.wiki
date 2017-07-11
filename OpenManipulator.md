@@ -3,18 +3,18 @@
 
 ***
 
-### [[1. OpenManipulator Chain]]
+### [[OpenManipulator Chain]]
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.PNG
 
-### [[2. OpenManipulator SCARA]]
+### [[OpenManipulator SCARA]]
 
-### [[3. OpenManipulator Link]]
+### [[OpenManipulator Link]]
 
-### [[4. OpenManipulator Planar]]
+### [[OpenManipulator Planar]]
 
-### [[5. OpenManipulator Delta]]
+### [[OpenManipulator Delta]]
 
-### [[6. OpenManipulator Stewart]]
+### [[OpenManipulator Stewart]]
 
-### [[7. OpenManipulator Linear]]
+### [[OpenManipulator Linear]]
