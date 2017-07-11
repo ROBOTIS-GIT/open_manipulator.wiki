@@ -26,7 +26,83 @@
 
 ### ROS
 
+ [![](https://img.youtube.com/vi/Qhvk5cnX2hM/0.jpg)](https://www.youtube.com/watch?v=Qhvk5cnX2hM)
+
+Install dependent packages for the Open-Manipulator.
+
+  $ `sudo apt-get install ros-kinetic-desktop-full ros-kinetic-moveit* ros-kinetic-dynamixel-sdk ros-kinetic-dynamixel-workbench-toolbox ros-kinetic-robotis-math ros-kinetic-industrial-core` 
+
+  $ `cd ~/catkin_ws/src/`
+  $ `git clone https://github.com/ROBOTIS-GIT/open_manipulator.git`
+  $ `cd ~/catkin_ws && catkin_make` 
+
+If catkin_make command is completed without any errors, the preparation for Open-Manipulator is done.
+
+## Gazebo(3D)
+
+Below command will load the Open-Manipulator on Gazebo environment.
+
+ $ `roslaunch open_manipulator_gazebo open_manipulator_gazebo.launch`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_gazebo_1.jpg)
+
+In order to control Open-Manipulator, please use topic publish with below command in a new terminal window.
+
+ $ `rostopic pub /open_manipulator_chain/joint2_position/command std_msgs/Float64 "data: 1.0" --once`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_gazebo_2.jpg)
+
+In order to run Open-Manipulator simulation with MoveIt!, open a new terminal window and enter below command.
+
+ $ `roslaunch open_manipulator_moveit open_manipulator_demo.launch use_gazebo:=true`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_1.jpg)
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_2.jpg)
+
+In order to control gripper, please use topic publish with below command in a new terminal window.
+
+ $ `rostopic pub /robotis/open_manipulator/gripper std_msgs/String "data: 'grip_on'" --once`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_gripper.jpg)
+
+## Platform
+
+Below command will load the Open-Manipulator with DYNAMIXEL X-series.
+
+ $ `roslaunch open_manipulator_dynamixel_ctrl dynamixel_controller.launch`
+
+In order to run Open-Manipulator simulation with MoveIt!, open a new terminal window and enter below command.
+
+ $ `roslaunch open_manipulator_moveit open_manipulator_demo.launch`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_real_1.jpg)
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_real_2.jpg)
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_real_3.jpg)
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_real_4.jpg)
+
+## TurtleBot3 Waffle with OpenManipulator Chain
+
+Install dependent packages for the Open-Manipulator.
+
+.. code-block:: bash
+
+ $ `cd ~/catkin_ws/src`
+ $ `git clone https://github.com/ROBOTIS-GIT/turtlebot3.git`
+ $ `cd ~/catkin_ws && catkin_make`
+
+Below command will load the TurtleBot3 Waffle with Open-Manipulator on Rviz.
+
+ $ `roslaunch open_manipulator_with_tb3 open_manipulator_chain_with_tb3_rviz.launch`
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/TurtleBot3_with_Open_Manipulator.jpg)
+
 ### OpenCR
+
+[OpenCR WIKI](https://github.com/ROBOTIS-GIT/OpenCR/wiki/arduino_examples_openmanipulator_chain)
 
 ## Image of OpenManipulator Chain
 
