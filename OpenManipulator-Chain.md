@@ -33,7 +33,9 @@
  $ `sudo apt-get install ros-kinetic-desktop-full ros-kinetic-moveit* ros-kinetic-dynamixel-sdk ros-kinetic-dynamixel-workbench-toolbox ros-kinetic-robotis-math ros-kinetic-industrial-core` 
 
  $ `cd ~/catkin_ws/src/`
+
  $ `git clone https://github.com/ROBOTIS-GIT/open_manipulator.git`
+
  $ `cd ~/catkin_ws && catkin_make` 
 
 * If catkin_make command is completed without any errors, the preparation for Open-Manipulator is done.
@@ -89,7 +91,9 @@
 * Install dependent packages for the Open-Manipulator.
 
  $ `cd ~/catkin_ws/src`
+
  $ `git clone https://github.com/ROBOTIS-GIT/turtlebot3.git`
+
  $ `cd ~/catkin_ws && catkin_make`
 
 * Below command will load the TurtleBot3 Waffle with Open-Manipulator on Rviz.
