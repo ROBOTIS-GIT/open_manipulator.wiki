@@ -1,5 +1,5 @@
 ###### [[Home]]
-###### [[Types]]
+###### [[OpenManipulator]]
 
 ###### [Chain](https://github.com/ROBOTIS-GIT/open_manipulator/wiki)
  - [Specification](https://github.com/ROBOTIS-GIT/open_manipulator/wiki)
