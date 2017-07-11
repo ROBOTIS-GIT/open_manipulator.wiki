@@ -11,5 +11,3 @@
 ### OpenCR
 
 ## Image of OpenManipulator Link
-
-**Comming Soon...**
