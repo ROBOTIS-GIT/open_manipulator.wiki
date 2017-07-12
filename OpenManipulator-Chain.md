@@ -22,6 +22,12 @@
 
 ## Hardware Setup
 
+[Parts of OpenManipulator](https://docs.google.com/a/robotis.com/spreadsheets/d/1h46Vw3amU0FZl3JSRS42BNoAaKeJoDlHAJGMKVe05ts/edit?usp=sharing)
+
+* Items that are painted in purple are purchased on ROBOTIS SHOP
+* Items that are painted in green are purchased on shopping mall
+* Items that are painted in yellow are 3D printing parts
+
 ## Software Setup
 
 ### ROS
