@@ -5,7 +5,7 @@
 
 ### [[OpenManipulator Chain]]
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.PNG)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.jpg)
 
 ### [[OpenManipulator SCARA]]   (Be released in Summer)
 
