@@ -66,9 +66,9 @@
 
  $ `roslaunch open_manipulator_moveit open_manipulator_demo.launch use_gazebo:=true`
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_1.jpg)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_1.PNG)
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_2.jpg)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_moveit_sim_2.PNG)
 
 * In order to control gripper, please use topic publish with below command in a new terminal window.
 
