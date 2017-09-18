@@ -15,6 +15,7 @@
 | **Software**        |  -        |  ROS, Dynamixel SDK, Arduino, Processing  |
 | **Main Controller** |  -        |  Laptop PC, OpenCR                        |
 
+
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_SCARA_spec_side.PNG)
 
 ## Hardware Setup
