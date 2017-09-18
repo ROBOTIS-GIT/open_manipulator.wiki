@@ -27,8 +27,6 @@
 
 ## Software Setup
 
-### ROS
-
 ### OpenCR
 
 [OpenCR WIKI](https://github.com/ROBOTIS-GIT/OpenCR/wiki/arduino_examples_openmanipulator_SCARA)
