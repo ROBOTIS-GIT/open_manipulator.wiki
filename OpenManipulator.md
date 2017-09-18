@@ -7,9 +7,13 @@
 
 ![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Chain_OnShape.jpg)
 
-### [[OpenManipulator SCARA]]   (Be released in Summer)
+### [[OpenManipulator SCARA]]
 
-### [[OpenManipulator Link]]    (Be released in Summer)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_SCARA_OnShape.jpg)
+
+### [[OpenManipulator Link]]
+
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Link_OnShape.jpg)
 
 ### [[OpenManipulator Planar]]  (Be released in Autumn)
 
