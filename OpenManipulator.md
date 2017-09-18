@@ -9,11 +9,11 @@
 
 ### [[OpenManipulator SCARA]]
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_SCARA_OnShape.jpg)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_SCARA_OnShape.PNG)
 
 ### [[OpenManipulator Link]]
 
-![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Link_OnShape.jpg)
+![](https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/OpenManipulator/OpenManipulator_Link_OnShape.PNG)
 
 ### [[OpenManipulator Planar]]  (Be released in Autumn)
 
