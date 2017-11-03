@@ -24,7 +24,7 @@
 
 [Parts of OpenManipulator](https://docs.google.com/a/robotis.com/spreadsheets/d/1h46Vw3amU0FZl3JSRS42BNoAaKeJoDlHAJGMKVe05ts/edit?usp=sharing)
 
-[CAD files](https://goo.gl/NsqJMu)
+[CAD Files](https://goo.gl/NsqJMu)
 
 * Items that are painted in purple are purchased on ROBOTIS SHOP
 * Items that are painted in green are purchased on shopping mall
